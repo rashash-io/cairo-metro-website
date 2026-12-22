@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "lines": "Lines",
+    "planner": "Route Planner",
+    "fares": "Fares & Tickets",
+    "alerts": "Service Alerts",
+    "news": "News",
+    "careers": "Careers",
+    "menu": "Menu",
+    "theme": "Theme",
+    "language": "Language"
+  },
+  "home": {
+    "heroTitle": "Cairo Metro",
+    "heroSubtitle": "Fast. Reliable. Connecting Cairo.",
+    "planner": {
+      "title": "Plan Your Journey"
+    },
+    "alerts": {
+      "title": "Service Alerts",
+      "viewAll": "View all alerts",
+      "noAlerts": "No active service disruptions."
+    },
+    "lines": {
+      "title": "Metro Lines",
+      "stations": "stations",
+      "viewLine": "View Line",
+      "viewOnMap": "View on map"
+    },
+    "news": {
+      "title": "Latest News",
+      "readMore": "Read More",
+      "viewAll": "View all news"
+    }
+  },
+  "footer": {
+    "tagline": "Connecting Cairo since 1987",
+    "links": {
+      "about": "About",
+      "contact": "Contact Us",
+      "privacy": "Privacy Policy",
+      "accessibility": "Accessibility",
+      "openData": "Open Data"
+    },
+    "copyright": "© {year} Cairo Metro Authority. All rights reserved."
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "switchToArabic": "Switch to Arabic",
+    "switchToEnglish": "Switch to English"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for doesn’t exist or has been moved.",
+    "home": "Back to home",
+    "planner": "Plan a route"
+  },
+  "linesPage": {
+    "title": "Metro Lines Map",
+    "subtitle": "Pick a line to see its route and stations on the map.",
+    "pickLine": "Choose a metro line",
+    "allLines": "All lines",
+    "mapLabel": "Map of Cairo Metro lines",
+    "stationCount": "{count} stations",
+    "changeTo": "Change to",
+    "selectHint": "Select a line, on the buttons above or directly on the map, to see its stations.",
+    "approximateNote": "Station positions are approximate."
+  },
+  "planner": {
+    "title": "Route Planner",
+    "subtitle": "Choose two stations to see the fastest route, transfers, time and fare.",
+    "from": "From Station",
+    "to": "To Station",
+    "search": "Find Route",
+    "swap": "Swap stations",
+    "selectStation": "Select a station…",
+    "searchStation": "Search stations in Arabic or English",
+    "noStation": "No station found",
+    "loading": "Finding the best route…",
+    "fare": "Fare",
+    "minutes": "{count} min",
+    "stops": "{count, plural, one {# stop} other {# stops}}",
+    "transfers": "{count, plural, =0 {Direct, no transfers} one {# transfer} other {# transfers}}",
+    "towards": "Towards {station}",
+    "board": "Board at",
+    "alight": "Get off at",
+    "changeAt": "Change at {station}",
+    "showStops": "Show {count} intermediate stops",
+    "hideStops": "Hide stops",
+    "currency": "EGP",
+    "approximate": "Times are estimates and station data is provisional.",
+    "routeMap": "Map of your route",
+    "share": "Copy link",
+    "copied": "Link copied",
+    "errors": {
+      "network": "The route planner is unavailable right now. Please try again shortly.",
+      "station_not_found": "One of these stations was not found.",
+      "no_route": "No route found between these stations.",
+      "same_station": "Choose two different stations.",
+      "unknown": "Something went wrong. Please try again."
+    },
+    "empty": "Pick your stations above to plan a trip."
+  }
+}

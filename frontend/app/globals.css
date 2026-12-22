@@ -1,0 +1,259 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Cairo Metro brand: sampled from the logo */
+  --color-brand:             #BE1615;  /* LED red of the "M" */
+  --color-brand-dark:        #8E100F;  /* hover / pressed */
+  --color-brand-light:       #FCEAEA;  /* tinted backgrounds */
+  --color-charcoal:          #323232;  /* star outline */
+  --color-silver:            #BDBDBD;  /* star fill */
+
+  /* Metro lines */
+  --color-line-1:            #E2231A;
+  --color-line-2:            #0057A8;
+  --color-line-3:            #009D44;
+
+  /* Semantic (background/foreground/border/muted come from the shadcn tokens below) */
+  --color-muted-bg:          #F3F4F6;
+  --color-alert-warning:     #F59E0B;
+  --color-alert-warning-bg:  #FFFBEB;
+
+  /* Typography */
+  --font-sans: var(--font-geist-sans), 'Cairo', 'Noto Sans Arabic', system-ui, sans-serif;
+  --font-arabic: 'Cairo', 'Noto Sans Arabic', sans-serif;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    @apply bg-background text-foreground;
+  }
+
+  /* Smooth focus rings */
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  /* Dark mode overrides */
+  .dark {
+    --color-muted-bg:          #262626;
+    --color-brand:             #E5484D;  /* lighter red: readable on dark surfaces */
+    --color-brand-dark:        #BE1615;
+    --color-brand-light:       #3B1414;
+    --color-charcoal:          #1f1f1f;
+    --color-alert-warning-bg:  #2d1900;
+  }
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+/* Theme toggle: blur crossfade (View Transitions API) */
+[data-transition='blur-fast']::view-transition-old(root) {
+  animation: theme-blur-out 200ms ease-out both;
+}
+[data-transition='blur-fast']::view-transition-new(root) {
+  animation: theme-blur-in 200ms ease-out both;
+}
+
+@keyframes theme-blur-out {
+  from { opacity: 1; filter: blur(0); }
+  to   { opacity: 0; filter: blur(8px); }
+}
+
+@keyframes theme-blur-in {
+  from { opacity: 0; filter: blur(8px); }
+  to   { opacity: 1; filter: blur(0); }
+}
+
+@theme inline {
+  --font-heading:        var(--font-sans);
+  --color-sidebar-ring:        var(--sidebar-ring);
+  --color-sidebar-border:        var(--sidebar-border);
+  --color-sidebar-accent-foreground:        var(--sidebar-accent-foreground);
+  --color-sidebar-accent:        var(--sidebar-accent);
+  --color-sidebar-primary-foreground:        var(--sidebar-primary-foreground);
+  --color-sidebar-primary:        var(--sidebar-primary);
+  --color-sidebar-foreground:        var(--sidebar-foreground);
+  --color-sidebar:        var(--sidebar);
+  --color-chart-5:        var(--chart-5);
+  --color-chart-4:        var(--chart-4);
+  --color-chart-3:        var(--chart-3);
+  --color-chart-2:        var(--chart-2);
+  --color-chart-1:        var(--chart-1);
+  --color-ring:        var(--ring);
+  --color-input:        var(--input);
+  --color-border:        var(--border);
+  --color-destructive:        var(--destructive);
+  --color-accent-foreground:        var(--accent-foreground);
+  --color-accent:        var(--accent);
+  --color-muted-foreground:        var(--muted-foreground);
+  --color-muted:        var(--muted);
+  --color-secondary-foreground:        var(--secondary-foreground);
+  --color-secondary:        var(--secondary);
+  --color-primary-foreground:        var(--primary-foreground);
+  --color-primary:        var(--primary);
+  --color-popover-foreground:        var(--popover-foreground);
+  --color-popover:        var(--popover);
+  --color-card-foreground:        var(--card-foreground);
+  --color-card:        var(--card);
+  --color-foreground:        var(--foreground);
+  --color-background:        var(--background);
+  --radius-sm:        calc(var(--radius) * 0.6);
+  --radius-md:        calc(var(--radius) * 0.8);
+  --radius-lg:        var(--radius);
+  --radius-xl:        calc(var(--radius) * 1.4);
+  --radius-2xl:        calc(var(--radius) * 1.8);
+  --radius-3xl:        calc(var(--radius) * 2.2);
+  --radius-4xl:        calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background:        #ffffff;
+  --foreground:        #111827;
+  --card:        oklch(1 0 0);
+  --card-foreground:        oklch(0.145 0 0);
+  --popover:        oklch(1 0 0);
+  --popover-foreground:        oklch(0.145 0 0);
+  --primary:        #BE1615;
+  --primary-foreground:        #ffffff;
+  --secondary:        oklch(0.97 0 0);
+  --secondary-foreground:        oklch(0.205 0 0);
+  --muted:        #F3F4F6;
+  --muted-foreground:        #6B7280;
+  --accent:        oklch(0.97 0 0);
+  --accent-foreground:        oklch(0.205 0 0);
+  --destructive:        oklch(0.577 0.245 27.325);
+  --border:        #E5E7EB;
+  --input:        oklch(0.922 0 0);
+  --ring:        #BE1615;
+  --chart-1:        oklch(0.87 0 0);
+  --chart-2:        oklch(0.556 0 0);
+  --chart-3:        oklch(0.439 0 0);
+  --chart-4:        oklch(0.371 0 0);
+  --chart-5:        oklch(0.269 0 0);
+  --radius:        0.625rem;
+  --sidebar:        oklch(0.985 0 0);
+  --sidebar-foreground:        oklch(0.145 0 0);
+  --sidebar-primary:        oklch(0.205 0 0);
+  --sidebar-primary-foreground:        oklch(0.985 0 0);
+  --sidebar-accent:        oklch(0.97 0 0);
+  --sidebar-accent-foreground:        oklch(0.205 0 0);
+  --sidebar-border:        oklch(0.922 0 0);
+  --sidebar-ring:        oklch(0.708 0 0);
+}
+
+.dark {
+  --background:        #171717;
+  --foreground:        #f5f5f5;
+  --card:        #262626;
+  --card-foreground:        oklch(0.985 0 0);
+  --popover:        #1f1f1f;
+  --popover-foreground:        oklch(0.985 0 0);
+  --primary:        #E5484D;
+  --primary-foreground:        #ffffff;
+  --secondary:        oklch(0.269 0 0);
+  --secondary-foreground:        oklch(0.985 0 0);
+  --muted:        #262626;
+  --muted-foreground:        #a3a3a3;
+  --accent:        oklch(0.269 0 0);
+  --accent-foreground:        oklch(0.985 0 0);
+  --destructive:        oklch(0.704 0.191 22.216);
+  --border:        #3a3a3a;
+  --input:        oklch(1 0 0 / 15%);
+  --ring:        #E5484D;
+  --chart-1:        oklch(0.87 0 0);
+  --chart-2:        oklch(0.556 0 0);
+  --chart-3:        oklch(0.439 0 0);
+  --chart-4:        oklch(0.371 0 0);
+  --chart-5:        oklch(0.269 0 0);
+  --sidebar:        oklch(0.205 0 0);
+  --sidebar-foreground:        oklch(0.985 0 0);
+  --sidebar-primary:        oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground:        oklch(0.985 0 0);
+  --sidebar-accent:        oklch(0.269 0 0);
+  --sidebar-accent-foreground:        oklch(0.985 0 0);
+  --sidebar-border:        oklch(1 0 0 / 10%);
+  --sidebar-ring:        oklch(0.556 0 0);
+}
+/* Lines map: dark mode.
+   OSM raster tiles have no dark style, so invert just the tile layer. Metro lines and
+   station markers live in other panes and keep their real colours.
+   Replace with a native dark tile style when moving to a production tile source. */
+.dark .metro-map {
+  background: #171717;
+}
+.dark .metro-map .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.95) contrast(0.9) saturate(0.6);
+}
+.dark .metro-map .leaflet-bar a {
+  background-color: #262626;
+  border-color: #3a3a3a;
+  color: #f5f5f5;
+}
+.dark .metro-map .leaflet-bar a:hover {
+  background-color: #3a3a3a;
+}
+.metro-map .metro-attribution {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin: 0 0.375rem 0.375rem !important;
+  padding: 0.125rem;
+  border-radius: 9999px;
+  background: rgb(255 255 255 / 0.85);
+  color: #525252;
+  font-size: 0.6875rem;
+  line-height: 1;
+  direction: ltr;
+}
+.metro-map .metro-attribution-text {
+  padding-inline-end: 0.375rem;
+  white-space: nowrap;
+}
+.metro-map .metro-attribution-text a {
+  color: inherit;
+  text-decoration: underline;
+}
+.metro-map .metro-attribution-toggle {
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.metro-map .metro-attribution-toggle:focus-visible {
+  outline: 2px solid #E5484D;
+  outline-offset: 1px;
+}
+.dark .metro-map .metro-attribution {
+  background: rgb(23 23 23 / 0.8);
+  color: #a3a3a3;
+}
+.dark .metro-map .metro-attribution-text a {
+  color: #E5484D;
+}
+.dark .metro-map .leaflet-tooltip {
+  background: #262626;
+  border-color: #3a3a3a;
+  color: #f5f5f5;
+}
+.dark .metro-map .leaflet-tooltip-top::before {
+  border-top-color: #262626;
+}
