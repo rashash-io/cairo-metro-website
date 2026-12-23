@@ -3,7 +3,7 @@
  * Types mirror the API response; move them to packages/shared with the monorepo setup.
  */
 
-export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:4000'
+import { API_URL } from './api'
 
 export type StationDto = { slug: string; nameEn: string; nameAr: string }
 export type LineDto = { slug: string; number: number; colorHex: string; nameEn: string; nameAr: string }

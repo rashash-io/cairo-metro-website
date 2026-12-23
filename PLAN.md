@@ -241,7 +241,9 @@ Build and wire up both apps first, with placeholder content, so there's a runnin
 - [ ] Service alerts management (create / edit / expire); alerts affect planner results
 - [ ] Blog: admin editor (TipTap, ar/en), categories/tags, drafts, scheduling, public pages
 - [ ] Jobs: admin CRUD, open/close dates, auto-close cron, public careers pages
+  - Note (2026-12-23, public pages done early): `/[locale]/careers` lists open jobs with department and job-type filters (`?department=&type=`, shareable), plus "why work with us", "how to apply" and a free-to-apply anti-fraud notice. `/[locale]/careers/[slug]` shows the job, key facts, closing date and schema.org `JobPosting` JSON-LD; closed or unknown slugs return 404. Data is placeholder in `frontend/lib/jobs.ts` (8 open jobs, 1 closed, shaped like `job_posts`) for HR to replace; swap in `GET /api/v1/jobs` once it exists. Still to do: admin CRUD, auto-close cron, ISR revalidation.
 - [ ] Job applications: form with CV upload, CAPTCHA, HR review screen, status changes, CSV export
+  - Note (2026-12-23): the applicant-facing form is built (`frontend/components/careers/ApplicationForm.tsx`): name, email, Egyptian mobile (Arabic digits accepted), CV (PDF/DOC/DOCX, 5 MB, drag and drop), optional cover letter, Law 151/2020 consent, inline errors. It POSTs multipart to `/api/v1/jobs/:slug/apply` (`frontend/lib/careers-api.ts`). The backend doesn't have that route yet, so applicants currently see "Online applications aren't available yet". When building it, allow POST in the backend CORS config (currently `methods: ['GET']`), and return error codes the form knows: `job_closed`, `duplicate_application`, `file_too_large`, `invalid_file`. Still to do: the endpoint, MinIO storage, ClamAV, CAPTCHA, HR screens.
 - [ ] Media uploads to MinIO, on-demand revalidation of pages
 
 ### Phase 6: Hardening, deploy and launch (weeks 8–10)

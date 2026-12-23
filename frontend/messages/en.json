@@ -102,5 +102,125 @@
       "unknown": "Something went wrong. Please try again."
     },
     "empty": "Pick your stations above to plan a trip."
+  },
+  "careers": {
+    "title": "Careers",
+    "subtitle": "Join the team that keeps Cairo moving. Browse open positions and apply online.",
+    "openPositions": "Open positions",
+    "department": "Department",
+    "jobType": "Job type",
+    "location": "Location",
+    "vacanciesLabel": "Vacancies",
+    "closingDate": "Closing date",
+    "allDepartments": "All departments",
+    "allTypes": "All job types",
+    "clearFilters": "Clear filters",
+    "showing": "Showing {shown} of {total, plural, one {# open position} other {# open positions}}",
+    "noResults": "No open positions match these filters.",
+    "noJobs": "There are no open positions right now. Please check back soon.",
+    "vacancies": "{count, plural, one {# vacancy} other {# vacancies}}",
+    "applyBy": "Apply by <time>{date}</time>",
+    "freeNotice": "Applying is free. Cairo Metro never asks for money at any stage of hiring, and only accepts applications through this website.",
+    "departments": {
+      "operations": "Operations",
+      "engineering": "Engineering & Maintenance",
+      "customer_service": "Customer Service",
+      "it": "Information Technology",
+      "administration": "Administration & Finance"
+    },
+    "types": {
+      "full_time": "Full-time",
+      "part_time": "Part-time",
+      "contract": "Contract",
+      "internship": "Internship"
+    },
+    "why": {
+      "title": "Why work with us",
+      "insurance": {
+        "title": "Insurance and stability",
+        "body": "Social insurance and medical cover for permanent staff, in one of Egypt's most important public services."
+      },
+      "training": {
+        "title": "Paid training",
+        "body": "Technical and safety training for every role, with recognised certificates."
+      },
+      "impact": {
+        "title": "Work that matters",
+        "body": "Millions of journeys a day depend on our team getting things right."
+      },
+      "growth": {
+        "title": "Room to grow",
+        "body": "Clear career paths and internal promotion as the network expands."
+      }
+    },
+    "how": {
+      "title": "How to apply",
+      "find": {
+        "title": "Find a role",
+        "body": "Browse the open positions and check the requirements and closing date."
+      },
+      "apply": {
+        "title": "Apply online",
+        "body": "Fill in the form on the job page and upload your CV (PDF or Word, up to 5 MB)."
+      },
+      "hear": {
+        "title": "Hear back from us",
+        "body": "Our HR team contacts shortlisted applicants by phone or email to arrange tests and interviews."
+      }
+    },
+    "job": {
+      "breadcrumb": "Breadcrumb",
+      "about": "About the role",
+      "requirements": "Requirements",
+      "applyNow": "Apply now",
+      "postedOn": "Posted on"
+    },
+    "form": {
+      "title": "Apply for this job",
+      "intro": "Fields marked * are required. It takes about 5 minutes.",
+      "fullName": "Full name",
+      "fullNameHint": "As written on your national ID card",
+      "email": "Email",
+      "phone": "Mobile number",
+      "phoneHint": "Egyptian mobile number",
+      "cv": "CV",
+      "cvChoose": "Choose a file",
+      "cvDrag": "or drag it here",
+      "cvHint": "PDF or Word (.doc, .docx), up to 5 MB",
+      "cvChange": "Choose a different file",
+      "cvRemove": "Remove file",
+      "coverLetter": "Cover letter (optional)",
+      "coverLetterHint": "Tell us briefly why you are a good fit for this role.",
+      "charactersLeft": "{count, plural, one {# character left} other {# characters left}}",
+      "consent": "I agree that Cairo Metro may store and use my personal data and CV to assess this application, in line with the Personal Data Protection Law (No. 151 of 2020). Only the HR team can see my application, and I can ask for my data to be deleted at any time.",
+      "submit": "Submit application",
+      "submitting": "Sending your application…",
+      "errors": {
+        "fullNameRequired": "Enter your full name.",
+        "fullNameShort": "Enter your full name, including your family name.",
+        "emailRequired": "Enter your email address.",
+        "emailInvalid": "Enter a valid email address, like name@example.com.",
+        "phoneRequired": "Enter your mobile number.",
+        "phoneInvalid": "Enter an Egyptian mobile number, like 010 1234 5678.",
+        "cvRequired": "Upload your CV.",
+        "cvType": "Your CV must be a PDF or Word file.",
+        "cvSize": "Your CV must be 5 MB or smaller.",
+        "coverLetterLong": "Keep your cover letter to 2,000 characters or fewer.",
+        "consentRequired": "Agree to the data notice to send your application."
+      },
+      "submitErrors": {
+        "network": "We couldn't send your application. Check your connection and try again.",
+        "not_found": "Online applications aren't available yet. Please try again later.",
+        "job_closed": "This job is no longer accepting applications.",
+        "duplicate_application": "You have already applied for this job with this email address.",
+        "rate_limited": "Too many attempts. Please wait a few minutes and try again.",
+        "file_too_large": "Your CV must be 5 MB or smaller.",
+        "invalid_file": "Your CV must be a PDF or Word file.",
+        "unknown": "Something went wrong. Please try again."
+      },
+      "successTitle": "Application sent",
+      "successBody": "Thank you, {name}. We have received your application for {job}. If you are shortlisted, our HR team will contact you by phone or email.",
+      "backToJobs": "Back to all jobs"
+    }
   }
 }

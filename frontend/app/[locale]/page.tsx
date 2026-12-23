@@ -68,7 +68,7 @@ function HeroSection({ locale }: { locale: string }) {
               />
               <StatChip
                 icon="📍"
-                label={locale === 'ar' ? '+100 محطة' : '100+ Stations'}
+                label={locale === 'ar' ? '74 محطة' : '74 Stations'}
               />
               <StatChip
                 icon="🕐"
